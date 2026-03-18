@@ -1,0 +1,17 @@
+{
+  "name": "chatty",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Chatty: production-style real-time chat (MERN + Socket.io)",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
+
